@@ -42,46 +42,54 @@ Python (Pandas) was used for data extraction, cleaning, feature engineering, and
 
 **Key steps:**
 
-- Extraction:  
-Loading CRM datasets (contacts, deals, activities) from Excel files.
+- Extraction:
+  
+  Loading CRM datasets (contacts, deals, activities) from Excel files.
 
-<img width="1225" height="301" alt="image" src="https://github.com/user-attachments/assets/ec5f4abb-4da3-44bf-9e5b-e872b5401d64" />
+  <img width="1225" height="301" alt="image" src="https://github.com/user-attachments/assets/ec5f4abb-4da3-44bf-9e5b-e872b5401d64" />
 
  
 - Data Quality Assessment:
-Missing values, duplicate records, and data types were systematically explored across all CRM datasets.
-The analysis confirmed that the data was already clean, with no material missing values, no duplicate records, and correctly assigned data types.
-As a result, no corrective data cleaning actions were required prior to downstream analysis.
+  
+  Missing values, duplicate records, and data types were systematically explored across all CRM datasets.
+  The analysis confirmed that the data was already clean, with no material missing values, no duplicate records, and correctly assigned data types.
+  As a result, no corrective data cleaning actions were required prior to downstream analysis.
 
-<img width="430" height="835" alt="image" src="https://github.com/user-attachments/assets/04957c94-95cf-4883-8dad-556930dcd275" />
 
-<img width="321" height="538" alt="image" src="https://github.com/user-attachments/assets/ea6549a0-8335-4fff-83b6-87878e2a990c" />
+  <img width="430" height="835" alt="image" src="https://github.com/user-attachments/assets/04957c94-95cf-4883-8dad-556930dcd275" />
 
-<img width="245" height="211" alt="image" src="https://github.com/user-attachments/assets/b36ef8c1-507d-4b16-820a-5eedec36eaca" />
+
+  <img width="321" height="538" alt="image" src="https://github.com/user-attachments/assets/ea6549a0-8335-4fff-83b6-87878e2a990c" />
+
+
+  <img width="245" height="211" alt="image" src="https://github.com/user-attachments/assets/b36ef8c1-507d-4b16-820a-5eedec36eaca" />
 
 
 - Data Integration & Derivation:  
 
-Merging CRM datasets into a unified structure  
+  Merging CRM datasets into a unified structure  
 
-<img width="443" height="34" alt="image" src="https://github.com/user-attachments/assets/85f4e18c-8c05-4f53-96e9-6c826507a07c" />
+  <img width="443" height="34" alt="image" src="https://github.com/user-attachments/assets/85f4e18c-8c05-4f53-96e9-6c826507a07c" />
 
-<img width="487" height="34" alt="image" src="https://github.com/user-attachments/assets/bf7392b1-ad7a-407e-9632-dd48e145e8d7" />
+
+  <img width="487" height="34" alt="image" src="https://github.com/user-attachments/assets/bf7392b1-ad7a-407e-9632-dd48e145e8d7" />
 
 
 - Deriving metrics such as lead response time and customer-level indicators  
 
-<img width="401" height="269" alt="image" src="https://github.com/user-attachments/assets/694cd212-74e2-4428-bc5c-099695f3c77b" />
+  <img width="401" height="269" alt="image" src="https://github.com/user-attachments/assets/694cd212-74e2-4428-bc5c-099695f3c77b" />
 
-<img width="444" height="526" alt="image" src="https://github.com/user-attachments/assets/b67bde7a-0933-4be4-9bed-159c1f794bbf" />
 
-<img width="456" height="422" alt="image" src="https://github.com/user-attachments/assets/82b8e19b-21c2-48b9-a254-42465dbf4f82" />
+  <img width="444" height="526" alt="image" src="https://github.com/user-attachments/assets/b67bde7a-0933-4be4-9bed-159c1f794bbf" />
+
+
+  <img width="456" height="422" alt="image" src="https://github.com/user-attachments/assets/82b8e19b-21c2-48b9-a254-42465dbf4f82" />
 
 
 - Loading:  
-Loading the cleaned CRM tables into MySQL under the crm_analytics schema.
+  Loading the cleaned CRM tables into MySQL under the crm_analytics schema.
 
-<img width="716" height="592" alt="image" src="https://github.com/user-attachments/assets/16b03e19-c8d1-4c3f-963e-56dbc49ef7a3" />
+  <img width="716" height="592" alt="image" src="https://github.com/user-attachments/assets/16b03e19-c8d1-4c3f-963e-56dbc49ef7a3" />
 
 
 ---
