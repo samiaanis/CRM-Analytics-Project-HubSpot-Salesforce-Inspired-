@@ -46,7 +46,7 @@ Python (Pandas) was used for data extraction, cleaning, feature engineering, and
   
   Loading CRM datasets (contacts, deals, activities) from Excel files.
 
-  <img width="1225" height="301" alt="image" src="https://github.com/user-attachments/assets/ec5f4abb-4da3-44bf-9e5b-e872b5401d64" />
+  <img width="697" height="396" alt="image" src="https://github.com/user-attachments/assets/ca0efaa7-2eda-4b7f-b260-e7f72095a808" />
 
  
 - Data Quality Assessment:
